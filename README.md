@@ -24,8 +24,8 @@ A pipeline to map SNP coordinates between two genome assemblies, a reference gen
 4. Run nucmer for each query chromosome against the reference chromosomes.
 5. Run delta-filter on the resulting .delta files to filter and show-coords to convert to coords format.
 6. Run the main CrossMap script to convert coordinates.
-7. Recover inverted coordinates through the provided CrossMap script.
-8. Analyze results, if any positions are unmapped, extract 50 bp of flanking sequence on both sides of the SNP coordinate. All flanking sequence is extracted into a single FASTA file.
-9. Create a BLAST database of the query genome.
-10. Run a blastn blasting the flanking sequences against the query database.
-11. Analyze the BLAST results and produce a final report of the unmapped positions showing the BLAST hits or if there were no hits identified. 
+7. Recover inverted coordinates through the provided CrossMap script. 
+9. Analyze results, if any positions are unmapped, extract 50 bp of flanking sequence on both sides of the SNP coordinate. All flanking sequence is extracted into a single FASTA file.<br> _(Note that in testing, no positions were recovered through the recover reverse coords script, and only an error message is printed if there are recovered coordinates to be considered.)_
+10. Create a BLAST database of the query genome.
+11. Run a blastn blasting the flanking sequences against the query database.
+12. Analyze the BLAST results and produce a final report of the unmapped positions showing the BLAST hits or if there were no hits identified. 
