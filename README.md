@@ -28,4 +28,4 @@ A pipeline to map SNP coordinates between two genome assemblies, a reference gen
 9. Analyze results, if any positions are unmapped, extract 50 bp of flanking sequence on both sides of the SNP coordinate. All flanking sequence is extracted into a single FASTA file.<br> _(Note that in testing, no positions were recovered through the recover reverse coords script, and only an error message is printed if there are recovered coordinates to be considered.)_
 10. Create a BLAST database of the query genome.
 11. Run a blastn blasting the flanking sequences against the query database.
-12. Analyze the BLAST results and produce a final report of the unmapped positions showing the BLAST hits or if there were no hits identified. 
+12. Analyze the BLAST results and produce a final report of the unmapped positions showing the top 5 BLAST hits or if there were no hits identified. 
